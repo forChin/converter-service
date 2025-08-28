@@ -1,0 +1,16 @@
+<root>
+    <person>
+        <name>John Doe</name>
+        <age>30</age>
+        <certifications>
+            <item>
+                <title>CS758</title>
+                <institution>Harvard</institution>
+            </item>
+            <item>
+                <title>CS768</title>
+                <institution>Stanford</institution>
+            </item>
+        </certifications>
+    </person>
+</root>

@@ -1,0 +1,35 @@
+version: "3.9"
+
+services:
+  converter-service:
+    build:
+      context: .       
+      dockerfile: Dockerfile
+    container_name: converter-service
+    depends_on:
+      -  keycloak
+    environment:
+      HOST: ${HOST}
+      PORT: ${PORT}
+      KEYCLOAK_URL: ${KEYCLOAK_URL}
+      KEYCLOAK_REALM: ${KEYCLOAK_REALM}
+      KEYCLOAK_CLIENT_ID: ${KEYCLOAK_CLIENT_ID}
+      KEYCLOAK_CLIENT_SECRET: ${KEYCLOAK_CLIENT_SECRET}
+    ports:
+      - "${PORT}:${PORT}"   # map host:PORT -> container:PORT
+    restart: unless-stopped
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.0.6
+    container_name: keycloak
+    command:
+      - start-dev
+      - --import-realm
+      - --hostname=keycloak
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+    volumes:
+      - ./keycloak:/opt/keycloak/data/import:ro
+    ports:
+      - "8080:8080"

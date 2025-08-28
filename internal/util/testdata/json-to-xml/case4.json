@@ -1,0 +1,44 @@
+{
+  "info": {
+    "id": 101,
+    "name": "Emily Clark",
+    "active": true,
+    "score": 88.5,
+    "contacts": [
+      {
+        "type": "email",
+        "value": "emily@example.com"
+      },
+      {
+        "type": "phone",
+        "value": "+123456789"
+      },
+      {
+        "type": "phone",
+        "value": "+987654321"
+      }
+    ],
+    "projects": [
+      {
+        "title": "AI Research",
+        "team": [
+          "John",
+          "Jane"
+        ]
+      },
+      {
+        "title": "Blockchain Dev",
+        "team": [
+          "Alice",
+          "Bob"
+        ]
+      }
+    ],
+    "skills": [
+      "Go",
+      "Python",
+      "Rust"
+    ],
+    "notes": null
+  }
+}

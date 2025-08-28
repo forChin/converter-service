@@ -1,0 +1,62 @@
+<company id="c-1" country="US">
+  <name legal="LLC">Tech Co</name>
+  <founded year="2008">2008</founded>
+
+  <departments>
+    <department code="ENG">
+      <name>Engineering</name>
+      <employees>
+        <employee id="101" fulltime="true">
+          <name>John Doe</name>
+          <age unit="years">30</age>
+          <skills>
+            <skill level="senior">Go</skill>
+            <skill>Rust</skill>
+          </skills>
+        </employee>
+        <employee id="102">
+          <name>Jane Smith</name>
+          <age>29</age>
+          <skills>
+            <skill>Python</skill>
+            <skill>Bash</skill>
+          </skills>
+        </employee>
+      </employees>
+    </department>
+
+    <department code="MKT">
+      <name>Marketing</name>
+      <employees>
+        <employee id="201">
+          <name>Mike Ross</name>
+          <age>35</age>
+          <skills>
+            <skill>SEO</skill>
+          </skills>
+        </employee>
+      </employees>
+    </department>
+  </departments>
+
+  <products>
+    <product sku="A1" currency="USD">
+      <title>T-Shirt</title>
+      <price>19.99</price>
+      <tags>
+        <tag>apparel</tag>
+        <tag>summer</tag>
+      </tags>
+    </product>
+    <product sku="B2">
+      <title>Mug</title>
+      <price>12</price>
+      <tags>
+        <tag>kitchen</tag>
+      </tags>
+    </product>
+  </products>
+
+  <contact email="info@example.com" />
+  <support phone="+18005550123" />
+</company>

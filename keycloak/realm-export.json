@@ -1,0 +1,62 @@
+{
+  "realm": "local",
+  "enabled": true,
+  "users": [
+    {
+      "username": "testuser",
+      "enabled": true,
+      "email": "testuser@example.com",
+      "firstName": "Test",
+      "lastName": "User",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "password123",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "user-role"
+      ]
+    }
+  ],
+  "roles": {
+    "realm": [
+      {
+        "name": "user-role",
+        "description": "Default role for users"
+      },
+      {
+        "name": "admin-role",
+        "description": "Administrator role"
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "converter-service-client-id",
+      "enabled": true,
+      "secret": "converter-service-client-secret",
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "defaultRoles": [
+        "user-role"
+      ],
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": true,
+      "protocolMappers": [
+        {
+          "name": "audience-mapper",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "consentRequired": false,
+          "config": {
+            "included.client.audience": "converter-service-client-id",
+            "id.token.claim": "true",
+            "access.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ]
+}

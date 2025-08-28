@@ -1,0 +1,44 @@
+<root>
+    <info>
+        <id>101</id>
+        <name>Emily Clark</name>
+        <active>true</active>
+        <score>88.5</score>
+        <contacts>
+            <item>
+                <type>email</type>
+                <value>emily@example.com</value>
+            </item>
+            <item>
+                <type>phone</type>
+                <value>+123456789</value>
+            </item>
+            <item>
+                <type>phone</type>
+                <value>+987654321</value>
+            </item>
+        </contacts>
+        <projects>
+            <item>
+                <title>AI Research</title>
+                <team>
+                    <item>John</item>
+                    <item>Jane</item>
+                </team>
+            </item>
+            <item>
+                <title>Blockchain Dev</title>
+                <team>
+                    <item>Alice</item>
+                    <item>Bob</item>
+                </team>
+            </item>
+        </projects>
+        <skills>
+            <item>Go</item>
+            <item>Python</item>
+            <item>Rust</item>
+        </skills>
+        <notes></notes>
+    </info>
+</root>

@@ -1,0 +1,60 @@
+{
+  "company": {
+    "name": "Tech Co",
+    "founded": 2008,
+    "departments": [
+      {
+        "name": "Engineering",
+        "employees": [
+          {
+            "name": "John Doe",
+            "age": 30,
+            "skills": [
+              "Go",
+              "Rust"
+            ]
+          },
+          {
+            "name": "Jane Smith",
+            "age": 29,
+            "skills": [
+              "Python",
+              "Bash"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Marketing",
+        "employees": [
+          {
+            "age": 35,
+            "name": "Mike Ross",
+            "skills": [
+              "SEO"
+            ]
+          }
+        ]
+      }
+    ],
+    "products": [
+      {
+        "title": "T-Shirt",
+        "price": 19.99,
+        "tags": [
+          "apparel",
+          "summer"
+        ]
+      },
+      {
+        "title": "Mug",
+        "price": 12,
+        "tags": [
+          "kitchen"
+        ]
+      }
+    ],
+    "contact": null,
+    "support": null
+  }
+}

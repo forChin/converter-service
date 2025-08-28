@@ -1,0 +1,35 @@
+{
+  "info": {
+    "id": 1001,
+    "name": "Jane Smith",
+    "active": true,
+    "score": 95.5,
+    "address": {
+      "street": "Main Street",
+      "city": "Metropolis",
+      "postalCode": 12345
+    },
+    "emails": [
+      "jane@example.com",
+      "smith@example.com"
+    ],
+    "projects": [
+      {
+        "title": "AI Research",
+        "year": 2023,
+        "status": "ongoing"
+      },
+      {
+        "title": "Blockchain Dev",
+        "year": 2024,
+        "status": "planned"
+      }
+    ],
+    "skills": [
+      "Go",
+      "Python",
+      "Rust"
+    ],
+    "notes": null
+  }
+}

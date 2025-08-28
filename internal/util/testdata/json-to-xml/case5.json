@@ -1,0 +1,87 @@
+{
+  "company": {
+    "id": 5001,
+    "name": "Tech Solutions Inc",
+    "founded": 2008,
+    "active": true,
+    "departments": [
+      {
+        "name": "Engineering",
+        "budget": 1200000,
+        "employees": [
+          {
+            "id": 101,
+            "name": "John Doe",
+            "role": "Developer",
+            "skills": [
+              "Go",
+              "Rust",
+              null
+            ]
+          },
+          {
+            "id": 102,
+            "name": "Jane Smith",
+            "role": "DevOps",
+            "skills": [
+              "Python",
+              "Bash"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Marketing",
+        "budget": 500000,
+        "employees": [
+          {
+            "id": 201,
+            "name": "Mike Ross",
+            "role": "SEO Specialist",
+            "skills": [
+              "Content",
+              null
+            ]
+          }
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "title": "AI Analytics",
+        "status": "In Progress",
+        "milestones": [
+          {
+            "name": "Data Collection",
+            "completed": true
+          },
+          {
+            "name": "Model Training",
+            "completed": false
+          }
+        ]
+      },
+      {
+        "title": "Cloud Migration",
+        "status": "Completed",
+        "milestones": [
+          {
+            "name": "Infrastructure Setup",
+            "completed": true
+          }
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "type": "email",
+        "value": "info@techsolutions.com"
+      },
+      {
+        "type": "phone",
+        "value": "+18005551234"
+      }
+    ],
+    "notes": null
+  }
+}

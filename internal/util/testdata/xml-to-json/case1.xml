@@ -1,0 +1,14 @@
+<person>
+    <name>John Doe</name>
+    <age>30</age>
+    <certifications>
+        <certificate>
+            <title>CS758</title>
+            <institution>Harvard</institution>
+        </certificate>
+        <certificate>
+            <title>CS768</title>
+            <institution>Stanford</institution>
+        </certificate>
+    </certifications>
+</person>

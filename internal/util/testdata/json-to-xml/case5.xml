@@ -1,0 +1,87 @@
+<root>
+    <company>
+        <id>5001</id>
+        <name>Tech Solutions Inc</name>
+        <founded>2008</founded>
+        <active>true</active>
+        <departments>
+            <item>
+                <name>Engineering</name>
+                <budget>1200000</budget>
+                <employees>
+                    <item>
+                        <id>101</id>
+                        <name>John Doe</name>
+                        <role>Developer</role>
+                        <skills>
+                            <item>Go</item>
+                            <item>Rust</item>
+                            <item></item>
+                        </skills>
+                    </item>
+                    <item>
+                        <id>102</id>
+                        <name>Jane Smith</name>
+                        <role>DevOps</role>
+                        <skills>
+                            <item>Python</item>
+                            <item>Bash</item>
+                        </skills>
+                    </item>
+                </employees>
+            </item>
+            <item>
+                <name>Marketing</name>
+                <budget>500000</budget>
+                <employees>
+                    <item>
+                        <id>201</id>
+                        <name>Mike Ross</name>
+                        <role>SEO Specialist</role>
+                        <skills>
+                            <item>Content</item>
+                            <item></item>
+                        </skills>
+                    </item>
+                </employees>
+            </item>
+        </departments>
+        <projects>
+            <item>
+                <title>AI Analytics</title>
+                <status>In Progress</status>
+                <milestones>
+                    <item>
+                        <name>Data Collection</name>
+                        <completed>true</completed>
+                    </item>
+                    <item>
+                        <name>Model Training</name>
+                        <completed>false</completed>
+                    </item>
+                </milestones>
+            </item>
+            <item>
+                <title>Cloud Migration</title>
+                <status>Completed</status>
+                <milestones>
+                    <item>
+                        <name>Infrastructure Setup</name>
+                        <completed>true</completed>
+                    </item>
+                </milestones>
+            </item>
+        </projects>
+        <contacts>
+            <item>
+                <type>email</type>
+                <value>info@techsolutions.com</value>
+            </item>
+            <item>
+                <type>phone</type>
+                <value>+18005551234</value>
+            </item>
+        </contacts>
+        <notes></notes>
+    </company>
+</root>

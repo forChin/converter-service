@@ -1,0 +1,64 @@
+<root>
+  <company>
+    <name>Tech Co</name>
+    <founded>2008</founded>
+
+    <departments>
+      <item>
+        <name>Engineering</name>
+        <employees>
+          <item>
+            <name>John Doe</name>
+            <age>30</age>
+            <skills>
+              <item>Go</item>
+              <item>Rust</item>
+            </skills>
+          </item>
+          <item>
+            <name>Jane Smith</name>
+            <age>29</age>
+            <skills>
+              <item>Python</item>
+              <item>Bash</item>
+            </skills>
+          </item>
+        </employees>
+      </item>
+
+      <item>
+        <name>Marketing</name>
+        <employees>
+          <item>
+            <name>Mike Ross</name>
+            <age>35</age>
+            <skills>
+              <item>SEO</item>
+            </skills>
+          </item>
+        </employees>
+      </item>
+    </departments>
+
+    <products>
+      <item>
+        <title>T-Shirt</title>
+        <price>19.99</price>
+        <tags>
+          <item>apparel</item>
+          <item>summer</item>
+        </tags>
+      </item>
+      <item>
+        <title>Mug</title>
+        <price>12</price>
+        <tags>
+          <item>kitchen</item>
+        </tags>
+      </item>
+    </products>
+
+    <contact></contact>
+    <support></support>
+  </company>
+</root>

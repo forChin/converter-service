@@ -1,0 +1,33 @@
+<info>
+    <id>1001</id>
+    <name>Jane Smith</name>
+    <active>true</active>
+    <score>95.5</score>
+    <address>
+        <street>Main Street</street>
+        <city>Metropolis</city>
+        <postalCode>12345</postalCode>
+    </address>
+    <emails>
+        <email>jane@example.com</email>
+        <email>smith@example.com</email>
+    </emails>
+    <projects>
+        <project>
+            <title>AI Research</title>
+            <year>2023</year>
+            <status>ongoing</status>
+        </project>
+        <project>
+            <title>Blockchain Dev</title>
+            <year>2024</year>
+            <status>planned</status>
+        </project>
+    </projects>
+    <skills>
+        <skill>Go</skill>
+        <skill>Python</skill>
+        <skill>Rust</skill>
+    </skills>
+    <notes></notes>
+</info>
