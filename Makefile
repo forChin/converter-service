@@ -5,8 +5,9 @@ BINARY=converter-service
 build:
 	go build -o $(BINARY) ./cmd/converter-service
 
-run: build
-	./$(BINARY)
+# Load .env vars into environment and run the Go binary
+run:
+	export $$(cat .env | xargs) && ./$(BINARY)
 
 docker:
 	docker build -t converter-service:latest .

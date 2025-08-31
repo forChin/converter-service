@@ -1,20 +1,54 @@
-## Build:
+# Run
+## Run standalone:
+1) In the root of the project create '.env' config file with your values:
 ```
-  make build
-```
+HOST=0.0.0.0
+PORT=8070
 
-## Run locally (reads .env):
+KEYCLOAK_URL=http://localhost:8080
+KEYCLOAK_REALM=local
+KEYCLOAK_CLIENT_ID=converter-service-client-id
+KEYCLOAK_CLIENT_SECRET=converter-service-client-secret
+```
+2) Build and run executable with env vars from '.env' file:
 ```
   make run
 ```
 
-## Docker:
+## Run in Docker:
+1) In the root of the project create '.env' config file with your values:
+```
+HOST=0.0.0.0
+PORT=8070
+
+KEYCLOAK_URL=http://host.docker.internal:8080
+KEYCLOAK_REALM=local
+KEYCLOAK_CLIENT_ID=converter-service-client-id
+KEYCLOAK_CLIENT_SECRET=converter-service-client-secret
+```
+2) Build docker image and run container with env vars from '.env' file:
 ```
   make docker
-  docker run -p 8070:8070 --env-file .env converter-service:latest
+  docker run --add-host=host.docker.internal:host-gateway -p 8070:8070 --env-file .env converter-service:latest
 ```
 
-## Endpoints:
+## Run in docker-compose (with Keycloack):
+1) In the root of the project create '.env' config file with your values:
+```
+HOST=0.0.0.0
+PORT=8070
+
+KEYCLOAK_URL=http://keycloak:8080
+KEYCLOAK_REALM=local
+KEYCLOAK_CLIENT_ID=converter-service-client-id
+KEYCLOAK_CLIENT_SECRET=converter-service-client-secret
+```
+2) Run converter-service and keycloack containers with env vars from '.env' file:
+```
+  docker compose up
+```
+
+# Endpoints:
   `POST /convert` - converts input XML to JSON and vice versa.
 
 1) `Content-Type`: `application/json` -> returns `application/xml`
